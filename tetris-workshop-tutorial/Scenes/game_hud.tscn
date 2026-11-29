@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://bt0v2k42damqn"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_g4v7s"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+border_width_left = 3
+border_width_top = 3
+border_width_right = 3
+border_width_bottom = 3
+border_color = Color(0.0768358, 0.07683583, 0.07683576, 1)
+
+[node name="GameHUD" type="CanvasLayer" unique_id=1603624704]
+
+[node name="Panel" type="Panel" parent="." unique_id=821525146]
+custom_minimum_size = Vector2(200, 150)
+offset_left = 420.0
+offset_top = 150.0
+offset_right = 620.0
+offset_bottom = 300.0
+size_flags_horizontal = 8
+theme_override_styles/panel = SubResource("StyleBoxFlat_g4v7s")
+
+[node name="Label" type="Label" parent="." unique_id=1497151694]
+offset_left = 423.0
+offset_top = 96.0
+offset_right = 566.0
+offset_bottom = 141.0
+theme_override_font_sizes/font_size = 32
+text = "Incoming"
+
+[node name="ScoreLabel" type="Label" parent="." unique_id=2137469820]
+offset_left = 455.0
+offset_top = 310.0
+offset_right = 576.0
+offset_bottom = 355.0
+theme_override_font_sizes/font_size = 32
+text = "Score: 0"
+
+[node name="GameOverLabel" type="Label" parent="." unique_id=1815546409]
+offset_left = 110.0
+offset_top = 326.0
+offset_right = 293.0
+offset_bottom = 371.0
+theme_override_font_sizes/font_size = 32
+text = "Game Over!"
+
+[node name="StartGameButton" type="Button" parent="." unique_id=1158754141]
+offset_left = 125.0
+offset_top = 385.0
+offset_right = 260.0
+offset_bottom = 416.0
+text = "Start New Game"

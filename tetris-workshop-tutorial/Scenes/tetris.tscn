@@ -1,0 +1,49 @@
+[gd_scene format=4 uid="uid://du4hw75ego54j"]
+
+[ext_resource type="Script" uid="uid://cr16owubb7plb" path="res://Scripts/tetris_sample.gd" id="1_2i8ab"]
+[ext_resource type="Texture2D" uid="uid://bd51777ybgrwi" path="res://Assets/tetrominoes.png" id="1_t8p3t"]
+[ext_resource type="PackedScene" uid="uid://bt0v2k42damqn" path="res://Scenes/game_hud.tscn" id="2_2i8ab"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_2i8ab"]
+texture = ExtResource("1_t8p3t")
+texture_region_size = Vector2i(32, 32)
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_s5c7p"]
+tile_size = Vector2i(32, 32)
+sources/0 = SubResource("TileSetAtlasSource_2i8ab")
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_bkqy2"]
+texture = ExtResource("1_t8p3t")
+texture_region_size = Vector2i(32, 32)
+0:0/0 = 0
+1:0/0 = 0
+2:0/0 = 0
+3:0/0 = 0
+4:0/0 = 0
+5:0/0 = 0
+6:0/0 = 0
+7:0/0 = 0
+
+[sub_resource type="TileSet" id="TileSet_ur8gf"]
+tile_size = Vector2i(32, 32)
+sources/0 = SubResource("TileSetAtlasSource_bkqy2")
+
+[node name="Node2D" type="Node2D" unique_id=718615558]
+script = ExtResource("1_2i8ab")
+
+[node name="GameHUD" parent="." unique_id=1603624704 instance=ExtResource("2_2i8ab")]
+
+[node name="Board" type="TileMapLayer" parent="." unique_id=1968517354]
+tile_map_data = PackedByteArray("AAAAAAAAAAAHAAAAAAAAAAEAAAAHAAAAAAAAAAIAAAAHAAAAAAAAAAMAAAAHAAAAAAAAAAQAAAAHAAAAAAAAAAUAAAAHAAAAAAAAAAYAAAAHAAAAAAAAAAcAAAAHAAAAAAAAAAgAAAAHAAAAAAAAAAkAAAAHAAAAAAAAAAoAAAAHAAAAAAAAAAsAAAAHAAAAAAAAAAwAAAAHAAAAAAAAAA0AAAAHAAAAAAAAAA4AAAAHAAAAAAAAAA8AAAAHAAAAAAAAABAAAAAHAAAAAAAAABEAAAAHAAAAAAAAABIAAAAHAAAAAAAAABMAAAAHAAAAAAABAAAAAAAHAAAAAAACAAAAAAAHAAAAAAADAAAAAAAHAAAAAAAEAAAAAAAHAAAAAAAFAAAAAAAHAAAAAAAGAAAAAAAHAAAAAAAHAAAAAAAHAAAAAAAIAAAAAAAHAAAAAAAJAAAAAAAHAAAAAAAKAAAAAAAHAAAAAAALAAAAAAAHAAAAAAALAAEAAAAHAAAAAAALAAIAAAAHAAAAAAALAAMAAAAHAAAAAAALAAQAAAAHAAAAAAALAAUAAAAHAAAAAAALAAYAAAAHAAAAAAALAAcAAAAHAAAAAAALAAgAAAAHAAAAAAALAAkAAAAHAAAAAAALAAoAAAAHAAAAAAALAAsAAAAHAAAAAAALAAwAAAAHAAAAAAALAA0AAAAHAAAAAAALAA4AAAAHAAAAAAALAA8AAAAHAAAAAAALABAAAAAHAAAAAAALABEAAAAHAAAAAAALABIAAAAHAAAAAAALABMAAAAHAAAAAAAAABQAAAAHAAAAAAAAABUAAAAHAAAAAAABABUAAAAHAAAAAAACABUAAAAHAAAAAAADABUAAAAHAAAAAAAEABUAAAAHAAAAAAAFABUAAAAHAAAAAAAGABUAAAAHAAAAAAAHABUAAAAHAAAAAAAIABUAAAAHAAAAAAAJABUAAAAHAAAAAAAKABUAAAAHAAAAAAALABQAAAAHAAAAAAALABUAAAAHAAAAAAA=")
+tile_set = SubResource("TileSet_s5c7p")
+
+[node name="Active" type="TileMapLayer" parent="." unique_id=383836528]
+tile_set = SubResource("TileSet_ur8gf")
